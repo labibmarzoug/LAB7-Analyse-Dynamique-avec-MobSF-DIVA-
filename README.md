@@ -63,10 +63,11 @@ docker run -it --rm \
   -p 1337:1337 \
   opensecurity/mobile-security-framework-mobsf:latest
 ```
+<img width="1376" height="768" alt="lGihTijt" src="https://github.com/user-attachments/assets/521e5564-8456-4eb1-a2aa-2cdd5c20ac49" />
 
 ---
 
-## 📱 Étape 5 — Installation de DIVA
+## Étape 5 — Installation de DIVA
 
 ```bash
 wget https://github.com/payatu/diva-android/raw/master/DivaApplication.apk -O diva.apk
@@ -81,16 +82,19 @@ adb install diva.apk
 - Score de sécurité
 - Permissions
 - Secrets en dur
-
+<img width="1281" height="616" alt="image" src="https://github.com/user-attachments/assets/2f5b5857-b601-4992-891c-3f9f9111b916" />
 ### Dynamique
 - Logging
 - Stockage
 - WebView
 - Cryptographie
 
+
+<img width="1204" height="184" alt="image" src="https://github.com/user-attachments/assets/ac02ea2e-a2ee-40fb-b935-5697f4d3982b" />
+
 ---
 
-## 🏁 Conclusion
+## Conclusion
 
 - Environnement configuré
 - Analyse réalisée
